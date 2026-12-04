@@ -1,0 +1,8 @@
+name = "mental-athletics"
+compatibility_date = "2025-06-01"
+
+# Alleen statische bestanden: de hele app staat in /public en draait in de browser.
+# Geen Worker-code, geen opslag (KV) en geen database. Alles wat een gebruiker invult,
+# blijft op zijn of haar eigen apparaat. Dit past ruim binnen het gratis plan van Cloudflare.
+[assets]
+directory = "./public"

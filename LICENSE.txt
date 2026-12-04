@@ -1,0 +1,4 @@
+Geist (c) Vercel, en Instrument Serif (c) The Instrument Serif Project Authors.
+Beide lettertypes vallen onder de SIL Open Font License, versie 1.1:
+https://openfontlicense.org
+Bron: Google Fonts (fonts.google.com), latin- en latin-ext-subsets.
